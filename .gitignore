@@ -9,3 +9,6 @@ cinc-latex-template-download
 cinc-template/BVP_Sample.*
 cinc-template/1.pdf
 cinc-template/2.pdf
+.env
+.DS_Store
+Thumbs.db
